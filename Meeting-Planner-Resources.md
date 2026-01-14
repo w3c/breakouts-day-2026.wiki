@@ -43,7 +43,7 @@
 
 Dear Chairs, (ADJUST AS NEEDED)
 
-This is a call for breakout session proposals for W3C Breakouts Day 2026.
+This is a call for breakout session proposals for W3C Breakouts Day 2026. Breakouts Day is a remote event where participants organize discussion among the full W3C community about new or existing Web and W3C topics.
 
 In response to feedback after last year's event, this year's event will take place on two days to mitigate some time zone challenges:
 
@@ -54,6 +54,8 @@ No registration for the event is required. Anyone with a W3C account may partici
 
 \-\-\-\-\-\-\-\-<br/>
 Sessions
+
+You can help us by making sure your sessions are intended for community discussion of topics.
 
 To view proposed sessions:<br/>
    https://github.com/w3c/breakouts-day-2026/issues
@@ -66,6 +68,8 @@ To propose a session:<br/>
 
 For more information about W3C Breakouts Day 2026 (including who may propose a session, time slots, etc.), see:<br/>
   https://github.com/w3c/breakouts-day-2026/
+
+If you are a first-time breakout organizer and would like some help organizing your session, please contact us.
 
 Upcoming schedule:
 
