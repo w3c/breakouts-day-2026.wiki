@@ -45,8 +45,7 @@ Dear Chairs, (ADJUST AS NEEDED)
 
 This is a call for breakout session proposals for W3C Breakouts Day 2026.
 
-In response to feedback after last year's event, this year we will split the
-event across two days to accommodate time zone challenge:
+In response to feedback after last year's event, this year's event will take place on two days to mitigate some time zone challenges:
 
 * 25 March, 13:00-15:00 UTC (two 1-hour slots)
 * 26 March, 21:00-23:00 UTC (two 1-hour slots)
