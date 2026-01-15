@@ -239,16 +239,8 @@ Before your session:
 * The meeting planners will arrange for minutes bots (zakim and rrsagent) to be up and running in the IRC channel named in your session description before your session starts. You will find there a default agenda (created with agenda+) that you can adjust as needed. For more on Zakim, see:<br/>
 https://www.w3.org/2001/12/zakim-irc-bot.html
 
-During your session, please:
-
-* Find scribe(s). 
-* Remind people of policies: code of conduct, antitrust guidance, and recording (when you want to make a recording).
-* Endeavor to keep the session to 50 minutes.
-* Before you adjourn, tell people where the conversation will continue.
-* If you are using IRC bots, save the minutes ("rrsagent, make minutes) and end the meeting ("Zakim, end meeting”).
-
-For more guidance on running your session (including participation policies), see:<br/>
-https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#running-the-session
+Please see the (printable) checklist to help Chairs while they are running a session:
+ https://github.com/w3c/tpac-breakouts/wiki/Chair-checklist-during-a-breakout-session
 
 As a reminder, if you plan to record the session, it is a goal that only presentations be recorded, not discussion. Please see our recording policy for more information:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions
