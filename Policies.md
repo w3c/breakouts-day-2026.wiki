@@ -14,5 +14,5 @@ Members of the W3C Community, specifically:
 
 # Who can participate
 
-Same as above.
+Anyone with a W3C account (including non-Members) can participate in any session. 
 
