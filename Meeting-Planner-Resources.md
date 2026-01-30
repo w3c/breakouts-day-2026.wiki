@@ -16,7 +16,7 @@
   * Announce [Stable schedule available](#stable-schedule-available)
   * Set up Zoom rooms and add to repo (then push to calendar)
   * [Reach out to Team](https://lists.w3.org/Archives/Team/w3t/2025Mar/0056.html) to ask them to sign up for sessions.
-* 22 March
+* 23 March
   * Announce [Reminder about key Breakouts Day session actions](#reminder-about-key-breakouts-day-session-actions)
 * 25 March: W3C Breakouts Day - Part 1
   * Any last-minute changes
