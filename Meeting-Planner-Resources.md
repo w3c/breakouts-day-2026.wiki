@@ -2,7 +2,7 @@
 
 * 20 January 2026
   * [Call for Breakouts Day Session Proposals](#call-for-breakouts-day-session-proposals)
-* 5 February
+* 12 February
   * [Reminder of Call for Breakouts Day Session Proposals](#reminder-of-call-for-breakouts-day-session-proposals)
 * 3 March
   * [Second Reminder of Call for Breakouts Day Session Proposals](#second-reminder-of-call-for-breakouts-day-session-proposals)
