@@ -9,12 +9,13 @@
 * 10 March
   * Deadline for submitting proposals.
 * 12 March
+  * Request 6 zoom rooms.
   * Announce [Draft schedule available](#draft-schedule-available) to session proponents and to Team.
 * 19 March
   * Flip calendar events to confirmed. 
   * Remove "Draft" from draft schedule and make any other relevant changes (e.g., no more links to propose a session).
+  * Push zoom rooms to calendar.
   * Announce [Stable schedule available](#stable-schedule-available)
-  * Set up Zoom rooms and add to repo (then push to calendar)
   * [Reach out to Team](https://lists.w3.org/Archives/Team/w3t/2025Mar/0056.html) to ask them to sign up for sessions.
 * 23 March
   * Announce [Reminder about key Breakouts Day session actions](#reminder-about-key-breakouts-day-session-actions)
