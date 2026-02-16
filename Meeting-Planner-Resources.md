@@ -9,7 +9,7 @@
 * 10 March
   * Deadline for submitting proposals.
 * 12 March
-  * Request 6 zoom rooms.
+  * Request 6 zoom rooms, or adjust depending on the number of proposals.
   * Announce [Draft schedule available](#draft-schedule-available) to session proponents and to Team.
 * 19 March
   * Flip calendar events to confirmed. 
