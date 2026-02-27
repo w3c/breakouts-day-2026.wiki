@@ -133,7 +133,7 @@ Dear Chairs / Advisory Committee Representative
 
 W3C Breakouts Day 2026 is just 3 weeks away! If you plan to propose a breakout session (for 25 or 26 March), please do so before 10 March.
 
-We have received @@ proposals so there is plenty of room for more:<br/>
+We have received only a few proposals so there is plenty of room for more:<br/>
   https://github.com/w3c/breakouts-day-2026/issues
 
 If any of those sessions are of particular interest to you, we encourage you to express support through GitHub emojis.
