@@ -8,7 +8,7 @@
   * [Second Reminder of Call for Breakouts Day Session Proposals](#second-reminder-of-call-for-breakouts-day-session-proposals)
 * 10 March
   * Deadline for submitting proposals.
-  * If we have fewer than 4 proposals, we'll cancel the event.
+  * (If we have fewer than 4 proposals, we'll cancel the event.)
 * 12 March
   * Request 6 zoom rooms, or adjust depending on the number of proposals.
   * Announce [Draft schedule available](#draft-schedule-available) to session proponents and to Team.
