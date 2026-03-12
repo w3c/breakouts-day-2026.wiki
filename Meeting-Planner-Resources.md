@@ -161,13 +161,9 @@ Alexandra Lacourba
 Dear W3C Breakouts Day Session Chairs,
 
 We're pleased to announce a DRAFT schedule for W3C Breakouts Day 2026 sessions:<br/>
-https://www.w3.org/2026/03/breakouts-day-2026/#wednesday<br/>
-https://www.w3.org/2026/03/breakouts-day-2026/#thursday
+  https://www.w3.org/calendar/breakouts-day-2026/
 
 The schedule displays as a grid or listing depending on browser width.
-
-We will also publish the schedule using the W3C calendar:<br/>
- https://www.w3.org/calendar/breakouts-day-2026/
 
 \-\-\-\-\-\-\-\-<br/>
 Actions
@@ -181,7 +177,6 @@ By 25 March (the first day of the event), please:
 
 Upcoming schedule:
 
-* 12 March: Draft schedule announced
 * 19 March: Stable schedule announced
 * 25, 26 March: Breakout sessions
 
