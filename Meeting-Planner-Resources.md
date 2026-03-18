@@ -13,8 +13,7 @@
   * Request 6 zoom rooms, or adjust depending on the number of proposals.
   * Announce [Draft schedule available](#draft-schedule-available) to session proponents and to Team.
 * 19 March
-  * Flip calendar events to confirmed. 
-  * Remove "Draft" from draft schedule and make any other relevant changes (e.g., no more links to propose a session).
+  * Push "confirmed" sessions to calendar.
   * Push zoom rooms to calendar.
   * Announce [Stable schedule available](#stable-schedule-available)
   * [Reach out to Team](https://lists.w3.org/Archives/Team/w3t/2025Mar/0056.html) to ask them to sign up for sessions.
