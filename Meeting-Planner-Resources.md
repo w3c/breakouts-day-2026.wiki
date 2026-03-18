@@ -163,8 +163,6 @@ Dear W3C Breakouts Day Session Chairs,
 We're pleased to announce a DRAFT schedule for W3C Breakouts Day 2026 sessions:<br/>
   https://www.w3.org/calendar/breakouts-day-2026/
 
-The schedule displays as a grid or listing depending on browser width.
-
 \-\-\-\-\-\-\-\-<br/>
 Actions
 
@@ -196,19 +194,15 @@ Alex will send copies to
 Dear Chairs / Advisory Committee Representative
 
 We're pleased to announce a stable schedule for W3C Breakouts Day 2026:<br/>
-https://www.w3.org/2026/03/breakouts-day-2026/#wednesday<br/>
-https://www.w3.org/2026/03/breakouts-day-2026/#thursday
-
-The schedule displays as a grid or listing depending on browser width.
+  https://www.w3.org/calendar/breakouts-day-2026/
 
 IMPORTANT: Please note carefully the impact of Daylight Saving Time on your schedule.
 
-For session details (including room name and zoom information), please subscribe to the W3C Breakouts Day 2026 calendar, which we will update in case of any changes:<br/>
-  https://www.w3.org/calendar/breakouts-day-2026/
+For session details (including room name and Zoom information), please subscribe to the W3C Breakouts Day 2026 calendar, which we will update in case of any changes.
 
 Zoom information will be added to the calendar shortly before the beginning of the event.
 
-Please do not share zoom links on social media (to avoid unwanted disruptions).
+Please do not share Zoom links on social media (to avoid unwanted disruptions).
 
 With kind regards,<br/>
 Alexandra Lacourba
