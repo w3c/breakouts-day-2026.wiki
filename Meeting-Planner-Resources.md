@@ -193,8 +193,8 @@ Alex will send copies to
 Dear Chairs / Advisory Committee Representative
 
 We're pleased to announce a stable schedule for W3C Breakouts Day 2026:<br/>
-  List view: https://www.w3.org/calendar/breakouts-day-2026/<br/>
-  Grid view: https://www.w3.org/calendar/breakouts-day-2026/grid/
+  - List view: https://www.w3.org/calendar/breakouts-day-2026/<br/>
+  - Grid view: https://www.w3.org/calendar/breakouts-day-2026/grid/
 
 IMPORTANT: Please note carefully the impact of Daylight Saving Time on your schedule.
 
@@ -219,7 +219,8 @@ organize the agenda so that it is of interest to the broader TPAC
 community.
 
 Zoom and other information about your session on 25 or 26 March is available in the W3C Breakouts Day 2026 calendar:<br/>
-  https://www.w3.org/calendar/breakouts-day-2026/
+  - List view: https://www.w3.org/calendar/breakouts-day-2026/<br/>
+  - Grid view: https://www.w3.org/calendar/breakouts-day-2026/grid/
 
 Before your session:
 
