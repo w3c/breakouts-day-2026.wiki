@@ -193,7 +193,8 @@ Alex will send copies to
 Dear Chairs / Advisory Committee Representative
 
 We're pleased to announce a stable schedule for W3C Breakouts Day 2026:<br/>
-  https://www.w3.org/calendar/breakouts-day-2026/
+  List view: https://www.w3.org/calendar/breakouts-day-2026/<br/>
+  Grid view: https://www.w3.org/calendar/breakouts-day-2026/grid/
 
 IMPORTANT: Please note carefully the impact of Daylight Saving Time on your schedule.
 
