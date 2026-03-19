@@ -201,8 +201,7 @@ IMPORTANT: Please note carefully the impact of Daylight Saving Time on your sche
 For session details (including room name and Zoom information), please subscribe to the W3C Breakouts Day 2026 calendar, which we will update in case of any changes.
 
 Zoom information will be added to the calendar shortly before the beginning of the event.
-
-Please do not share Zoom links on social media (to avoid unwanted disruptions).
+Please do not share Zoom information on social media (to avoid unwanted disruptions).
 
 With kind regards,<br/>
 Alexandra Lacourba
