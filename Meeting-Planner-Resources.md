@@ -213,8 +213,7 @@ Alexandra Lacourba
 
 Dear W3C Breakouts Day Session Chairs,
 
-Thank you again for organization a session. We ask that you be sure to
-organize the agenda so that it is of interest to the broader TPAC
+Thank you again for organization a session. We ask that you organize the agenda so that it is of interest to the broader TPAC
 community.
 
 Zoom and other information about your session on 25 or 26 March is available in the W3C Breakouts Day 2026 calendar:<br/>
