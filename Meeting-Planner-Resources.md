@@ -24,13 +24,12 @@
   * Any last-minute changes
   * Join and watch #breakouts-day-help
   * Set up IRC bots
-  * Send Zoom host keys to the Team so that they can use them if needed.
+  * Send w3t an email with (1) Zoom host keys if needed and (2) invitation to join #breakouts-day-help
   * After the meeting: Save minutes and dismiss bots.
 * 26 March: W3C Breakouts Day - Part 2
   * Any last-minute changes
   * Join and watch #breakouts-day-help
   * Set up IRC bots
-  * Send Zoom host keys to the Team so that they can use them if needed.
   * After the meeting: Save minutes and dismiss bots.
 * 6 April
   * [Post-event thank you and request for minutes](#post-event-thank-you-and-request-for-minutes)
