@@ -15,7 +15,7 @@
 * 19 March
   * Push "confirmed" sessions to calendar.
   * Push zoom rooms to calendar.
-     * Note: Zoom sessions can be started by participants. By default we only share host keys on request.
+     * Note: Zoom sessions can be started by participants (shortly before the scheduled time). By default we only share host keys on request.
   * Announce [Stable schedule available](#stable-schedule-available)
   * [Reach out to Team](https://lists.w3.org/Archives/Team/w3t/2025Mar/0056.html) to ask them to sign up for sessions.
 * 23 March
