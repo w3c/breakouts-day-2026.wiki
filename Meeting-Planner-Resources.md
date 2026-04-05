@@ -269,7 +269,7 @@ We would like to make it easy for the people who participated in your breakout a
 * If you recorded your session through Zoom, the recordings and transcripts are now linked from the session description on GitHub, the Breakouts Day page, and the calendar. We invite you to help us improve the quality of the automatically generated transcript, ideally by sending us an edited transcript. Please be reminded of our recording policy:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions
 
-* To let people know where the discussion will continue (e.g., in a Community Group or mailing list), please add comments to the GitHub issue where you described your session.
+* If you wish to let people know where the discussion will continue (e.g., in a Community Group or mailing list), please add a comment to the GitHub issue for your session.
 
 * Please **do not close** the issue associated with your session!
 
