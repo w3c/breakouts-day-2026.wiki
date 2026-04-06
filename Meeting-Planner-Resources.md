@@ -256,7 +256,7 @@ Thank you for running a session [1] at Breakouts Day 2026.
 
 We would like to make it easy for the people who participated in your breakout and the broader W3C community to learn more. To that end:
 
-* We have added a "Meeting materials" section to each session description on GitHub. Please do not remove it. That section is for links to minutes, slides, and any other relevant materials (other than the agenda). If you had previously linked to minutes or slides in the Agenda section of the session description, you may wish to move those links to the Meeting materials section.
+* We have added a "Meeting materials" section to each session description on GitHub. Please do not remove it. In that section, please create a list of links to any minutes, slides, and any other relevant materials (other than the agenda). If you had previously linked to minutes or slides in the Agenda section of the session description, you may wish to move those links to the Meeting materials section.
    * Note: If you used IRC for minutes, we have already added a link to them from the Meeting materials section.
    * For instructions on how to edit a session description, see:<br/>
      https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#how-to-update-a-session-description
