@@ -275,9 +275,7 @@ We would like to make it easy for the people who participated in your breakout a
 
 We also welcome feedback on your experience organizing and running a breakout session so that we may continue to improve.
 
-Thank you!
-
-With kind regards,<br/>
+Thank you and kind regards,<br/>
 Ian and François
 
 [1] https://github.com/w3c/breakouts-day-2026/issues
