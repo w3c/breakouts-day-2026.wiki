@@ -247,7 +247,7 @@ Ian and François
 
 ## Post-event thank you and request for minutes 
 **From**: Ian<br/>
-**Subject**: W3C Breakouts Day follow-up<br/>
+**Subject**: W3C Breakouts Day 2026 follow-up<br/>
 **Bcc**: Session chairs
 
 Dear W3C Breakouts Day 2026 Session Chairs,
